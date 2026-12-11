@@ -8,10 +8,10 @@ It logs this pattern for each week:
 |---|---|---|---|---|
 | Monday | 09:30 | 3 | Trainer or assessor led training | Fundamentals of programming |
 | Monday | 14:00 | 3 | Trainer or assessor led training | QDD, Fundamentals of programming |
-| Tue–Fri | 09:00 | 4 | Gaining technical experience by doing my job | <WORK IMPACT> |
-| Tue–Fri | 14:00 | 4 | Gaining technical experience by doing my job | <WORK IMPACT> |
+| Tue–Fri | 09:00 | 4 | Gaining technical experience by doing my job | WORK_IMPACT |
+| Tue–Fri | 14:00 | 4 | Gaining technical experience by doing my job | WORK_IMPACT |
 
-WORK_IMPACT variable can be edited in code editor :)
+WORK_IMPACT variable can be edited in code editor
 ## Setup (one time)
 
 You need Python 3.8 or newer. In a terminal:
